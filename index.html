@@ -1,0 +1,77 @@
+<html>
+    <html lang="PL">
+        <head>
+            <meta charset="UTF-8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <title>Transition</title>
+        <style>
+            .box1 {
+                width: 200px;
+                height: 200px;
+                background-color: rgb(238, 137, 5);
+                transition:all ease-in-out;
+            }
+            .box1:hover {
+                width:300px;
+                height:200px;
+                background-color: red;
+                transition: all 2s ease-in-out;
+            }
+            .container {
+                display:flex;
+                flex-direction: column;
+                gap:10px;
+            }
+            .box{
+                width:120px;
+                height:120px;
+                background-color: royalblue;
+                color: white;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                transition: transform 2s;
+            }
+            .box span{
+                opacity:0;
+                color:white;
+                transition: opacity 0.5s;
+            }
+            
+            .box:hover span{
+                opacity:1;
+            }
+
+
+            .linear {
+                transition-timing-function: linear;
+            }
+            .ease{
+                transition-timing-function: ease;
+            }
+            .easein {
+                transition-timing-function: ease-in;
+            }
+            .easeout {
+                transition-timing-function: ease-out;
+            }
+            .linear:hover,
+            .ease:hover,
+            .easein:hover,
+            .easeout:hover{
+                transform:translateX(200px);
+            }
+        </style>
+        </head>
+        <body>
+            <div class="box1"></div>
+
+            <div class="container">
+                <div class="box linear">Linear</div>
+                <div class="box ease">Ease</div>
+                <div class="box easein">Ease-In</div>
+                <div class="box easeout">Ease-Out</div>
+            </div>
+
+        </body>
+    </html>
